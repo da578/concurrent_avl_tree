@@ -1,6 +1,0 @@
-# Tooling configuration for coverage & testing defaults
-[env]
-RUSTFLAGS = "-C instrument-coverage"
-
-[target.x86_64-unknown-linux-gnu]
-rustflags = ["-C", "instrument-coverage"]
