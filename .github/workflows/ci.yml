@@ -41,9 +41,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@1.91.1
       - uses: Swatinem/rust-cache@v2
       - name: Compile Benchmarks
-        run: cargo bench --no-run --verbose
+        run: cargo --bench benchmark -- --no-run --verbose
       - name: Quick Benchmark Execution
-        run: cargo bench -- --noplot --sample-size 10
+        run: cargo bench --bench benchmark -- --noplot --sample-size 10
 
   publish-dry-run:
     name: Crates.io Publish Dry Run
