@@ -5,8 +5,6 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
-
 ### Added
 - Placeholder for upcoming features, performance optimizations, or API extensions.
 
@@ -21,3 +19,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Criterion benchmark suite for arena, EBR, batch, and tree operations.
 - Integration & doc tests covering lifecycle, sorting invariants, and error propagation.
 - MIT License, CONTRIBUTING, CHANGELOG, and CODE_OF_CONDUCT documentation.
+
+## [Unreleased]
