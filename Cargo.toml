@@ -1,0 +1,27 @@
+[package]
+name = "concurrent_avl_tree"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91.1"
+authors = ["Dzulkifli Anwar"]
+description = "Lock-free readable AVL tree with epoch-based reclamation and background batch rebalancing."
+repository = "https://codeberg.org/dzulkifli/concurrent-avl-tree" # coming soon
+documentation = "https://docs.rs/concurrent-avl-tree"
+license = "MIT"
+readme = "README.md"
+keywords = ["concurrent", "avl-tree", "lock-free", "epoch-based-reclamation", "data-structure"]
+categories = ["data-structures", "concurrency", "algorithms"]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docrs"]
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.8.2", features = ["html_reports"] }
+
+
+[[bench]]
+name = "benchmark"
+harness = false
