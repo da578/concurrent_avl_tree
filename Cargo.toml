@@ -9,7 +9,7 @@ repository = "https://codeberg.org/ios-community/concurrent_avl_tree"
 documentation = "https://docs.rs/concurrent-avl-tree"
 license = "MIT"
 readme = "README.md"
-keywords = ["concurrent", "avl-tree", "lock-free", "epoch-based-reclamation", "data-structure"]
+keywords = ["concurrent", "avl-tree", "lock-free", "epoch-reclamation", "data-structure"]
 categories = ["data-structures", "concurrency", "algorithms"]
 
 [package.metadata.docs.rs]
