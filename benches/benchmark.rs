@@ -5,9 +5,9 @@
 //! HTML report generation, and baseline comparison.
 //!
 //! ## Execution & Baseline Management
-//! Run: `cargo bench -- --noplot`
-//! Save baseline: `cargo bench -- --save-baseline v0.1.0`
-//! Compare against baseline: `cargo bench -- --baseline v0.1.0`
+//! Run: `cargo bench --bench benchmark -- --noplot`
+//! Save baseline: `cargo bench --bench benchmark -- --save-baseline v0.1.0`
+//! Compare against baseline: `cargo bench --bench benchmark -- --baseline v0.1.0`
 //! Output location: `target/criterion/`
 
 use concurrent_avl_tree::concurrency::epoch::EpochBasedReclamation;
