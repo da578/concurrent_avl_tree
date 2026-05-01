@@ -30,7 +30,7 @@ jobs:
       - name: Doc Test Execution
         run: cargo test --doc --quiet
       - name: Strict rustdoc Generation
-        run: RUSTDOCFLAGS="-D warnings" cargo doc --no-deps --document-private-items=false
+        run: RUSTDOCFLAGS="-D warnings" cargo doc --no-deps
 
   benchmark-verify:
     name: Benchmark Compilation & Quick Run
